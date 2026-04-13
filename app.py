@@ -6,7 +6,7 @@ def get_className(classNo):
 
 if __name__ == '__main__':
     if not os.path.exists('/uploads/'):
-        os.makedirs('/uploads/')
+        os.makedirs('uploads', exist_ok=True)
     
     os.environ.setdefault("DJANGO_SETTINGS_MODULE", "config.settings")
     try:
